@@ -1,4 +1,4 @@
-# Hi, I'm Hadi Mohammed 👋
+# Hi, I'm Hadhi Muhammed 👋
 
 ### Odoo Developer | Python Developer | Full-Stack Software Development
 
